@@ -1,0 +1,12 @@
+50/302 matrix-product error <= 0.00005032
+100/302 matrix-product error <= 0.00012955
+150/302 matrix-product error <= 0.00024079
+200/302 matrix-product error <= 0.00204111
+250/302 matrix-product error <= 0.02824885
+300/302 matrix-product error <= 0.12220537
+center defect lower bound at grid points >= 0.03424046
+Exact grid lower bound is at least 1/30.
+boundary error <= 0.00461339
+ring defect lower bound on the full interval >= 0.01921040
+Exact lower bound exceeds 1/100.
+replay wall time: 9.20s

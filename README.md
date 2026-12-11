@@ -11,14 +11,14 @@ This repository reports a partial formal result for the [registered fixed-range 
 
 ## Reproduction
 
-Replay the supplied factor proposals with Python and NumPy. The replay consumes the saved QR and SVD factors with integer arithmetic. Reproposing the factors with floating-point QR or SVD is optional.
+The replay consumes saved QR and SVD factors with integer arithmetic. Download the [factor archive](https://github.com/youn34756-ship-it/PC-003062/releases/download/certificate-v1/PC-3062-short-factors.gz) to the `certificate/` directory. You can also regenerate the witness with `OPENBLAS_NUM_THREADS=1 python certificate/factor_witness.py record certificate/PC-3062-short-factors.gz` when that file does not exist.
 
 ```sh
 python -m pip install numpy==2.3.3
 OPENBLAS_NUM_THREADS=1 python certificate/factor_witness.py replay certificate/PC-3062-short-factors.gz
 ```
 
-The witness is 64,827,723 bytes and its SHA-256 is `eb7da57e9e39a593d3de76e8826415e5bcf2f99b63ab7a17eb4e9e1f2cc0de04`. See the [recorded replay output](certificate/replay_output.txt) and the [finite-cut argument](Certificate.md).
+The released archive is 64,827,723 bytes and its SHA-256 is `eb7da57e9e39a593d3de76e8826415e5bcf2f99b63ab7a17eb4e9e1f2cc0de04`. See the [recorded replay output](certificate/replay_output.txt) and the [finite-cut argument](Certificate.md).
 
 With the [PC-3062 package](https://huggingface.co/datasets/OpenPhysics-Bench/physics-commons-tasks) and its Lean 4.35.0 environment installed, run the original comparator from `tasks/PC-003062/tests/verifier`.
 
